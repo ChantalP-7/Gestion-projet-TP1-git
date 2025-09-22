@@ -1,0 +1,13 @@
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	git_exercice1.log
+	instructions.html
+	instructions.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+commit 6e72776b0ba0f5dc3e9987ac0acdf74293a306fd
+Author: = <chanmichou37@gmail.com>
+Date:   Mon Sep 22 16:08:49 2025 -0400
+
+    Ajouts des fichiers index.html, main.js et style.css
